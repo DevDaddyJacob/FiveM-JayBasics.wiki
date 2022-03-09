@@ -36,11 +36,15 @@
 ## Vehicle Controls Options
 
 ### `CONFIG["VehicleControls"]["Enable"]`
-This is the master switch for this module of the script controlling all commands associated with this module of the script.
+This is the master switch for the vehicle control module of the script controlling all commands associated with this module of the script.
 - While set to `true` other commands in this module can be enabled and disabled respectivley
-- While set to `false` all other commands in this module cannot be enabled and disabled respectivley and are disabled
+- While set to `false` all other commands in this module are disabled and cannot be enabled and disabled respectivley
 
 ### `CONFIG["VehicleControls"]["EngineControl"]`
+This controls the [[engine|Features#commands]] and it's alias, as well as allows the exports and events to work
+- While set to `true` enables the egine command and the exports and events related to it
+- While set to `false` disables the egine command and the exports and events related to it
+*Note that [[`CONFIG["VehicleControls"]["Enable"]`|#configvehiclecontrolsenable]] must be set to true for this value to have any effect*
 
 ### `CONFIG["VehicleControls"]["TrunkControl"]`
 
@@ -53,6 +57,9 @@ This is the master switch for this module of the script controlling all commands
 ## Chat Commands Options
 
 ### `CONFIG["ChatCommands"]["Enable"]`
+This is the master switch for the chat commands module of the script controlling all commands associated with this module of the script.
+- While set to `true` other commands in this module can be enabled and disabled respectivley
+- While set to `false` all other commands in this module are disabled and cannot be enabled and disabled respectivley
 
 ### `CONFIG["ChatCommands"]["UseDefaultNames"]`
 
@@ -82,4 +89,4 @@ This is the master switch for this module of the script controlling all commands
 
 ---
 # DISCLAIMER
-#### For the love of god and to keep me and other sane while we provide support for this script, **DO NOT REMOVE** any config values or lines that have a value of `{}`. These are ment to be there for the structure of the config file, if you remove them your script **will not work**
+#### For the love of god and to keep me and others sane while we provide support for this script, **DO NOT REMOVE** any config values or lines that have a value of `{}`. These are ment to be there for the structure of the config file, if you remove them your script **will not work**
