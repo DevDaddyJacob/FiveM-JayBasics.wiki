@@ -36,6 +36,9 @@
 ## Vehicle Controls Options
 
 ### `CONFIG["VehicleControls"]["Enable"]`
+This is the master switch for this module of the script controlling all commands associated with this module of the script.
+- While set to `true` other commands in this module can be enabled and disabled respectivley
+- While set to `false` all other commands in this module cannot be enabled and disabled respectivley and are disabled
 
 ### `CONFIG["VehicleControls"]["EngineControl"]`
 
