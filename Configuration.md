@@ -44,7 +44,7 @@ This is the master switch for the vehicle control module of the script controlli
 This controls the [[engine|Features#commands]] and it's alias, as well as allows the exports and events to work
 - While set to `true` enables the egine command and the exports and events related to it
 - While set to `false` disables the egine command and the exports and events related to it
-*Note that [[`CONFIG["VehicleControls"]["Enable"]`|#configvehiclecontrolsenable]] must be set to true for this value to have any effect*
+*Note that [[CONFIG["VehicleControls"]["Enable"]|Configuration#configvehiclecontrolsenable]] must be set to true for this value to have any effect*
 
 ### `CONFIG["VehicleControls"]["TrunkControl"]`
 
