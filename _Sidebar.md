@@ -1,5 +1,5 @@
- - [Home Page]()
- - [Installation]()
+ - [[Home Page|Home]]
+ - [[Installation|Installation]]
  - [Configuration]()
  - [Features]()
 	 - [Vehicle Controls]()
