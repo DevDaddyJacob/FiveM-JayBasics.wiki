@@ -33,3 +33,45 @@ The bellow table will show an overview of every config option including their de
 ## Base Configuration
 
 ### `CONFIG["Locale"]`
+
+### `CONFIG["VehicleControls"]["Enable"]`
+
+### `CONFIG["VehicleControls"]["EngineControl"]`
+
+### `CONFIG["VehicleControls"]["TrunkControl"]`
+
+### `CONFIG["VehicleControls"]["HoodControl"]`
+
+### `CONFIG["VehicleControls"]["DoorControl"]`
+
+### `CONFIG["VehicleControls"]["WindowControl"]`
+
+### `CONFIG["ChatCommands"]["Enable"]`
+
+### `CONFIG["ChatCommands"]["UseDefaultNames"]`
+
+### `CONFIG["ChatCommands"]["DefaultMessagesToOOC"]`
+
+### `CONFIG["ChatCommands"]["ProximityRange"]`
+
+### `CONFIG["ChatCommands"]["oocCommand"]`
+
+### `CONFIG["ChatCommands"]["meCommand"]`
+
+### `CONFIG["ChatCommands"]["merCommand"]`
+
+### `CONFIG["ChatCommands"]["gmeCommand"]`
+
+### `CONFIG["ChatCommands"]["gmerCommand"]`
+
+### `CONFIG["ChatCommands"]["oocHex"]`
+
+### `CONFIG["ChatCommands"]["meHex"]`
+
+### `CONFIG["ChatCommands"]["merHex"]`
+
+### `CONFIG["ChatCommands"]["gmeHex"]`
+
+### `CONFIG["ChatCommands"]["gmerHex"]`
+
+### `CONFIG`
