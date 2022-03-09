@@ -1,6 +1,6 @@
 The config file can be found [here](https://github.com/JayPaulinCodes/JayBasics/blob/master/common/config.lua) we will go through each value one by one and explaining their purpose and how to use them.
 
-The bellow table will show an overview of every config option including their default value and data type they take.
+The bellow table will show an overview of every config option including their default value and data type they take. [[my internal link|internal-ref]]
 
 | Line # | Configuration Option | Data Type | Default Value |
 |--|--|--|--|
