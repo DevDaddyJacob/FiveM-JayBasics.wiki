@@ -5,7 +5,7 @@ The bellow table will show an overview of every config option including their de
 | Line # | Configuration Option | Data Type | Default Value |
 |--|--|--|--|
 | [1](https://github.com/JayPaulinCodes/JayBasics/blob/master/common/config.lua#L1) | [`CONFIG = {}`](https://github.com/JayPaulinCodes/JayBasics/wiki/Configuration#config--) | _**DO NOT CHANGE THIS**_ | `{}` | 
-| [[1|common]] | [`CONFIG = {}`]() | _**DO NOT CHANGE THIS**_ | `{}` | 
+| [[my internal link|internal-ref]] | [`CONFIG = {}`]() | _**DO NOT CHANGE THIS**_ | `{}` | 
 
 
 
