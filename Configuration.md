@@ -1,6 +1,6 @@
-The config file can be found [here](https://github.com/JayPaulinCodes/JayBasics/blob/master/common/config.lua) we will go through each value one by one and explaining their purpose and how to use them.
+#### The config file can be found [here](https://github.com/JayPaulinCodes/JayBasics/blob/master/common/config.lua) we will go through each value one by one and explaining their purpose and how to use them.
 
-The bellow table will show an overview of every config option including their default value and data type they take.
+#### The bellow table will show an overview of every config option including their default value and data type they take.
 
 | Line # | Configuration Option | Data Type | Default Value |
 |:---:|:---:|:---:|:---:|
@@ -25,7 +25,6 @@ The bellow table will show an overview of every config option including their de
 | [129](https://github.com/JayPaulinCodes/JayBasics/blob/master/common/config.lua#L129) | [`CONFIG["ChatCommands"]["merHex"]`]() | String ([[HEX Colour Code\|HEX-Colour-Codes]]) | `"#F1F1F1"` |
 | [130](https://github.com/JayPaulinCodes/JayBasics/blob/master/common/config.lua#L130) | [`CONFIG["ChatCommands"]["gmeHex"]`]() | String ([[HEX Colour Code\|HEX-Colour-Codes]]) | `"#2667FF"` |
 | [131](https://github.com/JayPaulinCodes/JayBasics/blob/master/common/config.lua#L131) | [`CONFIG["ChatCommands"]["gmerHex"]`]() | String ([[HEX Colour Code\|HEX-Colour-Codes]]) | `"#2667FF"` |
-| [](https://github.com/JayPaulinCodes/JayBasics/blob/master/common/config.lua#L) | [`CONFIG`]() | Boolean | `true` |
 
 
 
@@ -33,6 +32,8 @@ The bellow table will show an overview of every config option including their de
 ## Base Configuration
 
 ### `CONFIG["Locale"]`
+
+## Vehicle Controls Options
 
 ### `CONFIG["VehicleControls"]["Enable"]`
 
@@ -45,6 +46,8 @@ The bellow table will show an overview of every config option including their de
 ### `CONFIG["VehicleControls"]["DoorControl"]`
 
 ### `CONFIG["VehicleControls"]["WindowControl"]`
+
+## Chat Commands Options
 
 ### `CONFIG["ChatCommands"]["Enable"]`
 
@@ -74,4 +77,6 @@ The bellow table will show an overview of every config option including their de
 
 ### `CONFIG["ChatCommands"]["gmerHex"]`
 
-### `CONFIG`
+---
+# DISCLAIMER
+#### For the love of god and to keep me and other sane while we provide support for this script, **DO NOT REMOVE** any config values or lines that have a value of `{}`. These are ment to be there for the structure of the config file, if you remove them your script **will not work**
