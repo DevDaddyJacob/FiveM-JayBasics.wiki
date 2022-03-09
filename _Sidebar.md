@@ -1,9 +1,9 @@
  - [[Home Page|Home]]
  - [[Installation|Installation]]
- - [Configuration]()
- - [Features]()
-	 - [Vehicle Controls]()
-	 - [Chat Commands]()
-	 - [Misc Features]()
- - [Changelogs]()
- - [Support]()
+ - [[Configuration|Configuration]]
+ - [[Features|Features]]
+	 - [[Vehicle Controls|Features-Vehicle-Controls]]
+	 - [[Chat Commands|Features-Chat-Commands]]
+	 - [[Misc Features|Features-Misc-Features]]
+ - [[Changelogs|Changelogs]]
+ - [[Support|Support]]
