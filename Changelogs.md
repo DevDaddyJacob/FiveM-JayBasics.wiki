@@ -7,10 +7,6 @@
 | **Update Type** 	| N/A 	|
 
 #### Additions
-➕ Added
-
-#### Removals
-✖️ Removed
-
-#### Changes
-➖ Changed
+➕ Added Door System 
+➕ Added Window System
+➕ Added Engine Command
