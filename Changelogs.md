@@ -7,6 +7,7 @@
 | **Update Type** 	| N/A 	|
 
 #### Additions
-➕ Added Door System 
-➕ Added Window System
-➕ Added Engine Command
+➕ Added Door System <br>
+➕ Added Window System <br>
+➕ Added Engine Command <br>
+➕ Added Chat Commands And Character System <br>
