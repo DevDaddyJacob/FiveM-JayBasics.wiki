@@ -4,6 +4,6 @@
  - [[Features|Features]]
 	 - [[Vehicle Controls|Features-Vehicle-Controls]]
 	 - [[Chat Commands|Features-Chat-Commands]]
-	 - [[Misc Features|Features-Misc-Features]]
+	 - [[Weapon Controls|Features-Weapon-Controls]]
  - [[Changelogs|Changelogs]]
  - [[Support|Support]]
