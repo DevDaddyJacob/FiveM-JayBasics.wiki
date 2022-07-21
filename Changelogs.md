@@ -1,3 +1,45 @@
+## Version 0.3.1
+
+| **Release** 	| **Beta 0.3.1** 	|
+|---	|:---:	|
+| **Version** 	| 0.3.1 	|
+| **Release Date** 	| 21/07/2022 |
+| **Release Type** 	| Beta Content Update 	|
+
+#### Additions
+➕ Added Jail feature
+
+#### Changes
+➖ Fixed /ooc command (I guess somewhere along the way it got removed?)
+➖ Fixed some issues with the version checker
+➖ Fixed some issues resulting in the weapon icon not showing up at the proper times
+➖ Fixed a few typos in the Discord Presence back end and config
+
+
+## Version 0.3.0
+
+| **Release** 	| **Beta 0.3.0** 	|
+|---	|:---:	|
+| **Version** 	| 0.3.0 	|
+| **Release Date** 	| 02/07/2022 |
+| **Release Type** 	| Beta Content Update 	|
+
+#### Additions
+➕ Added customizable Discord rich presence
+
+## Version 0.2.2
+
+| **Release** 	| **Beta 0.2.2** 	|
+|---	|:---:	|
+| **Version** 	| 0.2.2 	|
+| **Release Date** 	| 06/06/2022 	|
+| **Release Type** 	| Beta Release Patch 	|
+
+#### Changes
+➖ [Issue #4] Fixed weapon fire mode not working with certain weapons
+➖ [Issue #3] Fixed being able to enable and disable taser laser while not equiped with a taser
+➖ [Issue #5] Fixed fire mode staying when switching to a weapon without fire modes
+
 ## Version 0.2.1
 
 | **Release** 	| **Beta 0.2.1** 	|
